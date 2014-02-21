@@ -4,7 +4,7 @@ By default, each software installed or updated with the deployment script will c
 1. Create a `.config` folder in the root of the repository.
 2. Copy all of the files available in the `deploy/config` into the newly created `.config` directory.
 3. Modify the config files in the `.config` directory to your preferences.
-4. Run `/vagrant/deploy/config.sh <software>`.
+4. Run `sudo /vagrant/deploy/config.sh <software>`.
 
    This will overwrite the existing config file for the specified software with the config files located in the `.config` directory. It will also restart the service/software when possible as well.
    
